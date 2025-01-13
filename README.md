@@ -1,2 +1,2 @@
-# AI-Lab-1
-This a temporary repository
+# Simple Game
+A simple ame project in C++
